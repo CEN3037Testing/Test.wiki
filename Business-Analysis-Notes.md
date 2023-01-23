@@ -17,13 +17,14 @@ Be open to alternative solutions based on available resources and their viabilit
 
 ﻿ISO/IEC/IEEE 29148:2018﻿, Figure 5, page 52.
 # 29148-2018 9.3 Business requirements specification (BRS) content
-This subclause defines the normative content of the business requirements specification (BRS). The 
+This sub clause defines the normative content of the business requirements specification (BRS). The 
 project shall produce the following information item content in accordance with the project’s policies 
 with respect to the business requirements specification. Organization of the content such as the order 
 and section structure may be selected in accordance with the project’s information management 
 policies.
 # An Introduction to Business Analysis and the Business Analyst Process Framework
 Link: https://www.bridging-the-gap.com/business-analysis-process/
+
 One struggle is helping stakeholders understand the value of the business analysis (BA) on any project.
 ![image](https://user-images.githubusercontent.com/119522861/213958425-63461035-475f-45fc-947f-1c4a8a062bb4.png)
 1. Get Oriented: ensure the BA moves quickly and be an effective contributor to project.
