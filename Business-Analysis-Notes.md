@@ -19,4 +19,8 @@ Be open to alternative solutions based on available resources and their viabilit
 # 29148-2018 9.3 Business requirements specification (BRS) content
 # An Introduction to Business Analysis and the Business Analyst Process Framework
 Link: https://www.bridging-the-gap.com/business-analysis-process/
+One struggle is helping stakeholders understand the value of the business analysis (BA) on any project.
+![image](https://user-images.githubusercontent.com/119522861/213958425-63461035-475f-45fc-947f-1c4a8a062bb4.png)
+1. Get Oriented
+* clarify role as BA to create deliverables to meet stakeholder needs, 
 # My Business Analysis
