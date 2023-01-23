@@ -62,3 +62,4 @@ One struggle is helping stakeholders understand the value of the business analys
 * communicate results to project sponsor and potentially to the project team and all members of organizations.
 * suggest follow-up projects and initiatives to realize intended business objectives.
 # My Business Analysis
+1. Created the Kanban template for future organization.
