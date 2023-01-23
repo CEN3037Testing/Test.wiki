@@ -17,4 +17,6 @@ Be open to alternative solutions based on available resources and their viabilit
 
 ﻿ISO/IEC/IEEE 29148:2018﻿, Figure 5, page 52.
 # 29148-2018 9.3 Business requirements specification (BRS) content
+# An Introduction to Business Analysis and the Business Analyst Process Framework
+Link: https://www.bridging-the-gap.com/business-analysis-process/
 # My Business Analysis
