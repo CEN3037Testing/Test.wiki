@@ -3,7 +3,7 @@ Requirements are specific descriptions of the client's needs. There are 5 activi
 ## Product and Process Requirements
 A product requirement is a need or constraint on the software to be developed. A process requirement is essentially a constraint on the development of the software. For example, a product requirement is "The software shall allow users to add items to cart." while a process requirement is "The software shall be developed using C++.".
 ## Functional and Nonfunctional Requirements
-Functional requirements describes what is the software is used for. Nonfunctional requirements describes the properties or qualities of the system. A functional requirement is "User shall input in English words and output in numbers." while a nonfunctional requirement is "The output in numbers shall happen within 5 seconds.".
+Functional requirements describes what is the software is used for. Nonfunctional requirements describes the properties or qualities of the system. A functional requirement is "User shall input in English words and output in numbers." while a nonfunctional requirement is "System shall respond to input within 5 seconds.".
 ## Requirements Construct
 How is a well-formed requirement made? It should be one of the following:
 * meets the the system to solve a problem or achieve an objective;
@@ -61,7 +61,20 @@ Requirements type attribute include the following:
 * usability/quality-in-use requirements as in the basis for design and evaluation of the system to meet user needs;
 * human factor requirements as in characteristics requirement for outcome of interaction with human user (ISO/IEC/IEEE, pg.14-15, 2018).
 # Sample Requirement Statement
-The system shall let the user click for input and output.
+The system shall allow the admin user to add and remove standard users from the database along with the relevant alphabetical order for name, age, and gender.
 ## Characteristics of this individual requirement
+* necessary since the requirement expresses the action needed: add and remove standard users;
+* appropriate since there is no unnecessary constraints, just alphabetical order;
+* unambiguous as the type of user;
+* complete as in sufficient information in describing the database;
+* singular as in single action of adding and removing;
+* feasible as in requirement can be realized within the constraint;
+* verifiable as in the customer would understand the requirement;
+* correct as in the usual entity need;
+* conforming as in specific language such as using 'shall'.
 ## Requirements language criteria
+There is no ambiguous language, no vague terms, and no generalization. 
 ##  Requirements attributes
+* Identification: Database.AddAndRemove.
+* Stakeholder Priority: High since needed functionality.
+* Type: The requirement is a product requirement since the database interacted with should have name, age, and gender. It is a functional requirement since it shows what the system shall do for the admin user to the standard users.
