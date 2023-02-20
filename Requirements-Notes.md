@@ -10,8 +10,10 @@ How is a well-formed requirement made? It should be one of the following:
 * qualified by measurable conditions;
 * bounded by constraints;
 * defines performance of system when used by stakeholder or capability of the system;
-* can be verified (ISO/IEC/IEEE, pg.10, 2018)
+* can be verified (ISO/IEC/IEEE, pg.10, 2018).
+
 A requirement is a statement that express a need with constraints and conditions (ISO/IEC/IEEE, pg.11, 2018). It follow the order of the subject of the requirement, the action that shall be done or the constraint (ISO/IEC/IEEE, pg.11, 2018). The common way of writing one would be: 
+
 * usage of 'shall';
 * non-requirements like descriptive text should not use 'must' to make mistake it as a requirement;
 * goals or preference are non-mandatory provisions and use 'should' and are not requirements;
