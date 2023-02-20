@@ -1,10 +1,48 @@
 # General Requirement Statement Notes
 Requirements are specific descriptions of the client's needs. There are 5 activities for requirements: elicitation, expressing, prioritizing, analyzing, and managing requirements. Elicitation is about getting requirements from the client. Expressing is framing the requirements in a usable form for the development team. Prioritizing is about focusing on the important parts and leave the less important parts for later. Managing requirement is to group and organize requirements in a way to ensure the project's success. 
 ## Product and Process Requirements
+A product requirement is a need or constraint on the software to be developed. A process requirement is essentially a constraint on the development of the software. For example, a product requirement is "The software shall allow users to add items to cart." while a process requirement is "The software shall be developed using C++.".
 ## Functional and Nonfunctional Requirements
+Functional requirements describes what is the software is used for. Nonfunctional requirements describes the properties or qualities of the system. A functional requirement is "User shall input in English words and output in numbers." while a nonfunctional requirement is "The output in numbers shall happen within 5 seconds.".
 ## Requirements Construct
+How is a well-formed requirement made? It should be one of the following:
+* meets the the system to solve a problem or achieve an objective;
+* qualified by measurable conditions;
+* bounded by constraints;
+* defines performance of system when used by stakeholder or capability of the system;
+* can be verified (ISO/IEC/IEEE, pg.10, 2018)
+A requirement is a statement that express a need with constraints and conditions (ISO/IEC/IEEE, pg.11, 2018). It follow the order of the subject of the requirement, the action that shall be done or the constraint (ISO/IEC/IEEE, pg.11, 2018). The common way of writing one would be: 
+* usage of 'shall';
+* non-requirements like descriptive text should not use 'must' to make mistake it as a requirement;
+* goals or preference are non-mandatory provisions and use 'should' and are not requirements;
+* suggestions are non mandatory provisions and use 'may;
+* use positive statements;
+* use active voice;
+* avoid terms similar to 'shall be able to' (ISO/IEC/IEEE, pg.11, 2018).
+In requirements, constraints are restrictions while conditions are measurable attributes.
 ## Characteristics of individual requirements
+A requirement shall possess these characteristics:
+* necessary as in the requirement defines an essential capability;
+* appropriate as in the requirement should be consistent to the level it refers to and not creating unnecessary;
+* unambiguous as in the requirement is easy to understand and read one way;
+* complete as in the requirement describes everything without need to elaborate;
+* singular as in the requirement states only one capability, characteristic, constraint, or quality factor (ISO/IEC/IEEE, pg.12, 2018).
+* feasible as in requirement can be done within the constraint;
+* verifiable as in the requirement can be proven to customer's satisfaction;
+* correct as in the requirement is the accurate need required;
+* conforming as in the requirement must follow the standards set earlier (ISO/IEC/IEEE, pg.13, 2018).
 ## Requirements language criteria
+Requirement is about 'what is needed' rather than 'how' (ISO/IEC/IEEE, pg.14, 2018). Requirements cannot be vague and must avoid the following:
+* superlatives (such as 'best', 'most');
+* subjective language (such as 'user friendly', 'easy to use', 'cost effective');
+* vague pronouns (such as 'it', 'this', 'that');
+* ambiguous terms such as adverbs and adjectives (such as 'almost always', 'significant', 'minimal') 
+and ambiguous logical statements (such as ‘or’, ‘and/or’);
+* open-ended, non-verifiable terms (such as 'provide support', 'but not limited to', 'as a minimum');
+* comparative phrases (such as 'better than', 'higher quality');
+* loopholes (such as 'if possible', 'as appropriate', 'as applicable');
+* terms that imply totality (such as ‘all’, ‘always’, ‘never’, and ‘every’) (ISO/IEC/IEEE, pg.14, 2018).
+All assumptions about requirements must be validated and documented (ISO/IEC/IEEE, pg.14, 2018).
 ## Requirements attributes
 # Sample Requirement Statement
 ## Characteristics of this individual requirement
