@@ -44,7 +44,24 @@ and ambiguous logical statements (such as ‘or’, ‘and/or’);
 * terms that imply totality (such as ‘all’, ‘always’, ‘never’, and ‘every’) (ISO/IEC/IEEE, pg.14, 2018).
 All assumptions about requirements must be validated and documented (ISO/IEC/IEEE, pg.14, 2018).
 ## Requirements attributes
+Requirements written well should have descriptive attributes to help identify relevant requirements, and to understand and manage requirements (ISO/IEC/IEEE, pg.14, 2018). Important requirement attributes include the following: 
+* identification in how the requirement is unique and links relationships;
+* version number as in the requirement is the correct version;
+* owner as in the person hold accountable about the requirement;
+* stakeholder priority as in requirements should be identified based on urgency on a scale 1-5 or High, Medium, or Low; 
+* risk as in the risk value for the requirement that determine if the requirement fails leading to failure in system verification and validation;
+* rationale as in the requirement needs reasons to support it;
+* difficulty as in the labeling requirements by ranking how difficult;
+* type as in organizing and categorizing requirement with relevant information (ISO/IEC/IEEE, pg.14-15, 2018).
+Requirements type attribute include the following:
+* functional/performance as in describing the system or system element functions or tasks to be performed by the system/attribute of the function;
+* interface as in requirement defined by how the system interacts with external system, within the system, or with each other;
+* process requirements as in the stakeholder requirements imposed such as compliance with laws;
+* quality requirements as in the measuring the 'how' of the requirement like security;
+* usability/quality-in-use requirements as in the basis for design and evaluation of the system to meet user needs;
+* human factor requirements as in characteristics requirement for outcome of interaction with human user (ISO/IEC/IEEE, pg.14-15, 2018).
 # Sample Requirement Statement
+The system shall let the user click for input and output.
 ## Characteristics of this individual requirement
 ## Requirements language criteria
 ##  Requirements attributes
