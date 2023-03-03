@@ -11,7 +11,7 @@ The sponsor is one of the co-owners of the restaurant that I sought out and is t
 * Menufy website : https://support.menufy.com/hc/en-us
 # 3. Business management requirements
 ## 1. Business environment
-The CS/SB 148: Beverage Law states that selling alcohol drinks shows that the alcoholic drinks must be secured, unopened, contained in a sealed bag, and available to customer who are 21 and older. The restaurant serves the right to not serve anyone as long as it doesn't violate anti-discrimination laws. The Federal Civil Right Act of 1964 shows the restaurant must serve the protected class base on the following:
+The CS/SB 148: Beverage Law and the Florida Statue 562.11 state that selling alcohol drinks shows that the alcoholic drinks must be secured, unopened, contained in a sealed bag, and available to customer who are 21 and older. The restaurant serves the right to not serve anyone as long as it doesn't violate anti-discrimination laws. The Federal Civil Right Act of 1964 shows the restaurant must serve the protected class base on the following:
 * race or color
 * national origin or citizenship status
 * religion or creed
@@ -44,7 +44,7 @@ The business rules are the following:
 6. Customers must have the ability to add special consideration notes when ordering.
 7. General allergen information or disclaimer must be provided in the menu.
 8. There must be a way to translate the website for non-English speakers. 
-9. Notification that delivery with alcoholic drinks must be secured, unopened, accompanied with the food orders that consists of 40% of the overall charge, and can only be made available for customers who are 21 and older. 
+9. Disclaimer must be provided for alcoholic drinks 
 10. 
 ## 3. Business operational constraints
 ## 4. Business operational modes
