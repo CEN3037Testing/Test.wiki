@@ -18,6 +18,7 @@ The CS/SB 148: Beverage Law states that selling alcohol drinks shows that the al
 * sex;
 * age;
 * physical disability.
+
 Florida statue 509.142 states the operator of public food service establishment may refuse accommodations or services to the person who possesses the following characteristics:
 * intoxication;
 * profanity;
