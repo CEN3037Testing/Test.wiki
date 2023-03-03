@@ -1,6 +1,8 @@
 # 1. Introduction
 ## 1. Business purpose
+The proposed system would be a website to improve the organization's sales, popularity, and navigability. The current business model is using a website from Menufy, a third party order platform. The sponsor is comfortable with the current model, but is willing to seek alternatives if it is more profitable. 
 ## 2. Business scope
+The organization is a single restaurant business that offers both dine-in, pick-up, and delivery by other third party apps such as UberEats. The proposed website will only replace the current one by Menufy, who currently offers compatibility with smartphones in terms of an app, delivery services, order notifications, and order management through a POS system.
 ## 3. Overview
 ## 4. Definitions
 ## 5. Major stakeholders 
