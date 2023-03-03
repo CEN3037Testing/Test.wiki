@@ -12,22 +12,22 @@ The sponsor is one of the co-owners of the restaurant that I sought out and is t
 # 3. Business management requirements
 ## 1. Business environment
 The CS/SB 148: Beverage Law states that selling alcohol drinks shows that the alcoholic drinks must be secured, unopened, contained in a sealed bag, and available to customer who are 21 and older. The restaurant serves the right to not serve anyone as long as it doesn't violate anti-discrimination laws. The Federal Civil Right Act of 1964 shows the restaurant must serve the protected class base on the following:
-* race or color;
-* national origin or citizenship status;
-* religion or creed;
-* sex;
-* age;
-* physical disability.
+* race or color
+* national origin or citizenship status
+* religion or creed
+* sex
+* age
+* physical disability
 
 Florida statue 509.142 states the operator of public food service establishment may refuse accommodations or services to the person who possesses the following characteristics:
-* intoxication;
-* profanity;
-* lewdness;
-* brawling;
-* language or conduct to disturb the peace or comfort of other guests;
-* engaging in illegal or disorderly conduct;
-* illegally possesses or deals in controlled substances;
-* or conduct that constitutes as a nuisance.
+* intoxication
+* profanity
+* lewdness
+* brawling
+* language or conduct to disturb the peace or comfort of other guests
+* engaging in illegal or disorderly conduct
+* illegally possesses or deals in controlled substances
+* conduct that constitutes as a nuisance
 
 ## 2. Mission, goals, and objectives
 ## 3. Business model
