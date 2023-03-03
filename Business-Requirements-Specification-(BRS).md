@@ -39,7 +39,7 @@ The business rules are the following:
 1. All completed orders should have a receipt that provides the quantity, base item price, subtotal, taxes, tips, and total in dollars.
 2. All order that are canceled, in-progress, or completed must be notified to the customer and appropriate restaurant staff.
 3. Accessibility options must be provided to customers.
-4. The sponsor has the executive decision on modify the menu.
+4. The sponsor has the executive decision on modifying the menu.
 5. Payments must only be in cash or credit. If credit, the information must be correct. 
 6. Customers must have the ability to add special consideration notes when ordering.
 7. General allergen information or disclaimer must be provided in the menu.
