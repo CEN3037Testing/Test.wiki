@@ -43,7 +43,7 @@ The business rules are the following:
 5. Payments must only be in cash or credit. If credit, the information must be correct. 
 6. Customers must have the ability to add special consideration notes when ordering.
 7. General allergen information or disclaimer must be provided in the menu.
-8. There must be a way to translate the website for non-English speakers. 
+8. Translation services must be provided in a way in the website for non-English speakers. 
 9. Disclaimer must be provided for alcoholic drinks 
 10. While following anti-discrimination laws, restaurant reserves the right to serve customers.
 ## 3. Business operational constraints
