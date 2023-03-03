@@ -45,7 +45,7 @@ The business rules are the following:
 7. General allergen information or disclaimer must be provided in the menu.
 8. There must be a way to translate the website for non-English speakers. 
 9. Disclaimer must be provided for alcoholic drinks 
-10. 
+10. While following anti-discrimination laws, restaurant reserves the right to serve customers.
 ## 3. Business operational constraints
 ## 4. Business operational modes
 ## 5. Business operational quality
