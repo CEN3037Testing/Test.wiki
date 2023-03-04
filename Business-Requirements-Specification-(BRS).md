@@ -72,31 +72,36 @@ The business rules are the following:
 # 5. Preliminary operation concept of proposed system
 ## 5.1 Preliminary operational concept
 ### a) operational policies and constraints
-* The website shall only be used by the sponsor, customers, and developer who are maintaining the website. 
+* The system shall only be used by the sponsor, customers, and developer who are maintaining. 
 ### b) description of the proposed system
-* The website shall be a restaurant website aimed at food pickups and shall be compatible with third party apps for food deliveries.
+* The system shall be a restaurant website aimed at food pickups and shall be compatible with third party apps for food deliveries.
 ### c) modes of system operation
-* The website shall be operable on any device that has access to the internet and can access the website.
+* The system shall be operable on any device that has access to the internet and can access the website.
 ### d) user classes and other involved personnel
-* General users would be the customers of the restaurant accessing the website with their computer or smartphone.
-* The web developer will provide administrative access on the system to the sponsor.
+* General users would be the customers of the restaurant accessing the system with their computer or smartphone. 
+* The sponsor will have overall administrative role in accepting changes and financial transactions. 
+* The web developer will code the website and eventually give the sponsor administrative role and how to use the site.
 ### c) support environment
 * General and technical support for the website is done through email, phone, and direct message listed by the website.
+* Customers can physically report to the restaurant in case website is down and all other communication methods cannot be used at the moment.
 ## 5.2 Preliminary operational scenarios
 * The website shall redirect users to various social media webpages. 
 * The website shall allow the user to add and remove items to shopping cart.
 * The website shall allow user to checkout, adjust for tips, and securely pay with a credit card.
-* The website shall provide the user information about the items with brief description.
-* The website shall allow the user to reserve order or reserve tables through the calendar function.
+* The website shall allow users to pay in cash.
+* The website shall provide the user information about the items with brief description and images.
+* The website shall allow the user to reserve order. 
+* The website shall allow the user to reserve tables through the calendar function.
 * The website shall allow user to subscribe to email list to receive promotional ads at the sponsor's discretion.
 * The website shall allow user to send personalized message about each order.
-* The website shall notify the sponsor if the user's transaction when through and prepare a notification of the order.
+* The website shall notify the sponsor if the user's transaction when through.
+* The website shall notify certain restaurant staff that the order is completed and proceed.
 * The website shall display an error message and the restaurant's phone number with brief message in case the system goes down.
 * The website can be reached after clicking the "Order Online" button on the Menufy website, which redirects the user to the new website, or through chosen domain.
 # 6. Other preliminary life-cycle concepts
 ## 6.1 Preliminary acquisition concept
 * The system solution will be acquired after negotiating with the web developer involved in the project.
-* The solicitation was done by interviewing the sponsor through conversations by text and call. The sponsor outlined the solution should have no expenses. The sponsor would like to know the progression of the website either through physical or online meetings.
+* The solicitation was done by interviewing the sponsor through conversations by text and call. The sponsor outlined the solution should have no expenses. The sponsor would like to know the progression of the website either through physical or online meetings. The sponsor is busy so meeting times can be done after 9 to 10 pm or occasionally when the restaurant is not busy.
 ## 6.2 Preliminary deployment concept
 * The system shall be validated when the sponsor and business analyst are able to meet face to face and discuss each functionality of the system.
 * The website goes through testing to make sure each functionality is working, such as using personal credit card to test payment functionality.
