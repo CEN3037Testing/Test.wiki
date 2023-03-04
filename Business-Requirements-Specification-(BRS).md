@@ -4,7 +4,7 @@ The proposed system would be a website to improve the organization's sales, popu
 ## 2. Business scope
 The organization is a family restaurant business that offers both dine-in, carry-out, and delivery by other third party apps such as UberEats. There are tables available that satisfy the ADA requirement for wheelchair access. The users are customers who plan to eat, restaurant staff such as servers and cooks, and the sponsor who is managing the restaurant as the co-owner. In case of natural disaster, the restaurant will not be opened or will have reduced capabilities based on the sponsor's discretion. Menufy currently offers compatibility with smartphones in terms of an app, delivery services compatibility, order notifications, order management through a POS system, and sharing the internal customer base using Menufy. Menufy does allow to using a new website instead of the the template they offered. The organization will retain all the functionality of the current Menufy system, as they does allow you to link with a website you have instead of relying on their template. The "Order Online" button will transition to the new proposed website.
 ## 3. Overview
-The business is interested in serving the customers.
+The business is interested in primarily serving the customers through the website.
 ## 4. Definitions
 ## 5. Major stakeholders 
 The sponsor is one of the co-owners of the restaurant that I sought out and is the person who will be in charge of the restaurant operation. He is involved in changing the menu, prices, and operation times. There are other co-owners involved financially, but otherwise not involved in the process as long the restaurant profits.
@@ -71,15 +71,16 @@ The business rules are the following:
 ### c) support environment
 * General and technical support for the system is done through email, phone, and direct message listed by the website.
 ## 5.2 Preliminary operational scenarios
+* The website shall redirect users to various social media webpages. 
 * The website shall allow the user to add and remove items to shopping cart.
 * The website shall allow user to checkout, adjust for tips, and securely pay with a credit card.
 * The website shall provide the user information about the items with brief description.
 * The website shall allow the user to reserve order or reserve tables through the calendar function.
 * The website shall allow user to subscribe to email list to receive promotional ads at the sponsor's discretion.
-* The website shall allow user to message to the restaurant.
+* The website shall allow user to send personalized message about each order.
 * The website shall notify the sponsor if the user's transaction when through and prepare a notification of the order.
 * The website shall display an error message and the restaurant's phone number with brief message in case the system goes down.
-* The website can be reached after clicking the "Order Online" button on the Menufy website, which redirects the user to the new website, or chosen domain.
+* The website can be reached after clicking the "Order Online" button on the Menufy website, which redirects the user to the new website, or through chosen domain.
 # 6. Other preliminary life-cycle concepts
 ## 6.1 Preliminary acquisition concept
 * The system solution will be acquired after negotiating with the web developer involved in the project.
