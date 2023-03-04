@@ -6,6 +6,7 @@ The organization is a family restaurant business that offers both dine-in, carry
 ## 3. Overview
 ## 4. Definitions
 * Point of sale (POS): where the retail transactions takes place along with other functions belonging to the business.
+* Search engine optimization (SEO): improving quality and quantity of website traffic to a website or web page from search engine.
 * Sponsor: one of the co-owners of the restaurant and the main person to report for this project.
 ## 5. Major stakeholders 
 The sponsor is one of the co-owners of the restaurant that I sought out and is the person who will be in charge of the restaurant operation. He is involved in changing the menu, prices, and operation times. There are other co-owners involved financially, but otherwise not involved in the process as long the restaurant profits. 
@@ -43,7 +44,7 @@ The proposed website should obtain the following business results:
 * reduce wait times for dine-in, carry-out, and delivery;
 * improve customer satisfaction.
 ## 3. Business model
-After reviewing the current website from Menufy, it would be ideal to add more to the website. In regards to the menu items, there should be images and descriptions as this will allow prospective customers to get a idea of what is being served, especially if they are unfamiliar with the food. Reduction in waste in terms of food can be done through the online promotions that customers will need to sign up for. Also, receipts from online orders can be saved so the owner can make market adjustments in serving certain foods and when ordering food from suppliers. To reduce wait times, the website would have a way to reserve or a form of waiting list to gauge how busy the restaurant is. Doing so would allow customers to be less frustrated if they wait for the food for a more than expected time period. 
+After reviewing the current website from Menufy, it would be ideal to add more to the website. In regards to the menu items, there should be images and descriptions as this will allow prospective customers to get a idea of what is being served, especially if they are unfamiliar with the food. Reduction in waste in terms of food can be done through the online promotions that customers will need to sign up for. Also, receipts from online orders can be saved so the owner can make market adjustments in serving certain foods and when ordering food from suppliers. To reduce wait times, the website would have a way to reserve or a form of waiting list to gauge how busy the restaurant is. Doing so would allow customers to be less frustrated if they wait for the food for a more than expected time period. Increasing customers through repeat or new customers can be done through improving SEO keywords to reach the website along with promotional deals to entice customers to come back.
 ## 4. Information environment
 a) 
 # 4. Business operational requirements
@@ -109,6 +110,8 @@ The business rules are the following:
 # 7. Project Constraints
 * Project should not cost money to create or maintain and requirements phase should be done by the end of May/June 2023 and the implementation, testing, integration phase by the end of 2023.
 * Potential costs should be discussed with sponsor.
-* All functionalities of the previous website should be retained.
+* Most functionalities of the previous website should be retained. The sponsor will have the final decision.
 # 8. Appendix
 ## 8.1 Acronyms and abbreviations
+* Point of sale (POS)
+* Search Engine Optimization (SEO)
