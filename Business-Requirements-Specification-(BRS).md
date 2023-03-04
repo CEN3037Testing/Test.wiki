@@ -4,12 +4,16 @@ The proposed system would be a website to improve the organization's sales, popu
 ## 2. Business scope
 The organization is a family restaurant business that offers both dine-in, carry-out, and delivery by other third party apps such as UberEats. There are tables available that satisfy the ADA requirement for wheelchair access. The users are customers who plan to eat, restaurant staff such as servers and cooks, and the sponsor who is managing the restaurant as the co-owner. In case of natural disaster, the restaurant will not be opened or will have reduced capabilities based on the sponsor's discretion. Menufy currently offers compatibility with smartphones in terms of an app, delivery services compatibility, order notifications, order management through a POS system, and sharing the internal customer base using Menufy. Menufy does allow to using a new website instead of the the template they offered. The organization will retain all the functionality of the current Menufy system, as they does allow you to link with a website you have instead of relying on their template. The "Order Online" button will transition to the new proposed website.
 ## 3. Overview
-The business is interested in primarily serving the customers through the website.
 ## 4. Definitions
 ## 5. Major stakeholders 
-The sponsor is one of the co-owners of the restaurant that I sought out and is the person who will be in charge of the restaurant operation. He is involved in changing the menu, prices, and operation times. There are other co-owners involved financially, but otherwise not involved in the process as long the restaurant profits.
+The sponsor is one of the co-owners of the restaurant that I sought out and is the person who will be in charge of the restaurant operation. He is involved in changing the menu, prices, and operation times. There are other co-owners involved financially, but otherwise not involved in the process as long the restaurant profits. 
 # 2. References
-* Menufy website : https://support.menufy.com/hc/en-us
+* Menufy: https://support.menufy.com/hc/en-us
+* McDonalds: https://www.mcdonalds.com/us/en-us.html
+* Olive Garden: https://www.olivegarden.com/home
+* Red Lobster: https://www.redlobster.com/
+* Florida's statues: http://www.leg.state.fl.us/statutes/
+* Florida's laws: http://laws.flrules.org/
 # 3. Business management requirements
 ## 1. Business environment
 For the case for selling alcohol, there are certain laws and statues to follow in Florida. The CS/SB 148: Beverage Law and the Florida Statue 562.11 state that selling alcohol drinks shows that the alcoholic drinks must be secured, unopened, contained in a sealed bag, and available to customer who are 21 and older. The restaurant serves the right to not serve anyone as long as it doesn't violate anti-discrimination laws. The Federal Civil Right Act of 1964 shows the restaurant must serve the protected class base on the following:
@@ -35,10 +39,11 @@ The proposed website should obtain the following business results:
 * reduction in waste in terms of food;
 * increase in customers and sales;
 * reduce wait times for dine-in, carry-out, and delivery;
-* improve customer satisfaction;
+* improve customer satisfaction.
 ## 3. Business model
-After reviewing the current website from Menufy, it would be ideal to add more to the website. In regards to the menu items, there should be images and descriptions as this will allow prospective customers to get a idea of what is being served, especially if they are unfamiliar with the food. Reduction in waste in terms of food can be done through the online promotions that customers will need to sign up for. To reduce wait times, the website would have a way to reserve or a form of waiting list to gauge how busy the restaurant is. Doing so would allow customers to be less frustrated if they wait for the food for a more than expected time period. 
+After reviewing the current website from Menufy, it would be ideal to add more to the website. In regards to the menu items, there should be images and descriptions as this will allow prospective customers to get a idea of what is being served, especially if they are unfamiliar with the food. Reduction in waste in terms of food can be done through the online promotions that customers will need to sign up for. Also, receipts from online orders can be saved so the owner can make market adjustments in serving certain foods and when ordering food from suppliers. To reduce wait times, the website would have a way to reserve or a form of waiting list to gauge how busy the restaurant is. Doing so would allow customers to be less frustrated if they wait for the food for a more than expected time period. 
 ## 4. Information environment
+a) 
 # 4. Business operational requirements
 ## 1. Business processes
 ## 2. Business operational policies and rules
@@ -54,22 +59,26 @@ The business rules are the following:
 9. Sale of alcoholic drinks must follow state and federal laws.
 10. Restaurant has the ability to reserve the right to serve customers.
 ## 3. Business operational constraints
+* Every completed order must show the receipt after checking out.
 ## 4. Business operational modes
+* When the website is receiving more traffic than usual, the website can shutdown or slowdown due to influx of users.
+* In instances of natural disaster, vacation, or unexpected emergencies, the website will notify users the restaurant's operation such as reduced hours or only carry-out. 
+* In scenarios if the restaurant is too busy or near closing, the waiting list or reservations will only work for the following day.
 ## 5. Business operational quality
 ## 6. Business structure
 # 5. Preliminary operation concept of proposed system
 ## 5.1 Preliminary operational concept
 ### a) operational policies and constraints
-* The system shall only be used by the sponsor, customers, and developer who are maintaining the website.
+* The website shall only be used by the sponsor, customers, and developer who are maintaining the website. 
 ### b) description of the proposed system
-* The system shall be a restaurant website aimed at food pickups and shall be compatible with third party apps for food deliveries.
+* The website shall be a restaurant website aimed at food pickups and shall be compatible with third party apps for food deliveries.
 ### c) modes of system operation
-* The system shall be operable on any device that has access to the internet and can access the website.
+* The website shall be operable on any device that has access to the internet and can access the website.
 ### d) user classes and other involved personnel
 * General users would be the customers of the restaurant accessing the website with their computer or smartphone.
-* The web developer will provide administrative access on the system to the sponsor, but not the code.
+* The web developer will provide administrative access on the system to the sponsor.
 ### c) support environment
-* General and technical support for the system is done through email, phone, and direct message listed by the website.
+* General and technical support for the website is done through email, phone, and direct message listed by the website.
 ## 5.2 Preliminary operational scenarios
 * The website shall redirect users to various social media webpages. 
 * The website shall allow the user to add and remove items to shopping cart.
@@ -84,18 +93,20 @@ The business rules are the following:
 # 6. Other preliminary life-cycle concepts
 ## 6.1 Preliminary acquisition concept
 * The system solution will be acquired after negotiating with the web developer involved in the project.
-* The solicitation was done by interviewing the sponsor through conversations by text and call. The sponsor outlined the solution should have no expenses. 
+* The solicitation was done by interviewing the sponsor through conversations by text and call. The sponsor outlined the solution should have no expenses. The sponsor would like to know the progression of the website either through physical or online meetings.
 ## 6.2 Preliminary deployment concept
 * The system shall be validated when the sponsor and business analyst are able to meet face to face and discuss each functionality of the system.
-* Then, the system is delivered by having tests to run and make sure each functionality is working, such as using personal credit card to test payment functionality.
-* Finally, the system is introduced into operation.
+* The website goes through testing to make sure each functionality is working, such as using personal credit card to test payment functionality.
+* Then, sponsor tests the website or given a video to show the functionalities.
+* Finally, the website is introduce to the restaurant's operation.
 ## 6.3 Preliminary support concept
-* Currently, general support shall mostly be done by the sponsor, but will be scalable to workers if the business grows. 
+* Currently, general support shall mostly be done by the sponsor, but will be scalable to wait staff or hosts if the business grows. 
 * The web developer will involved in training support, operating support, and maintenance support in the beginning.
 ## 6.4 Preliminary retirement concept
-* The system shall be retired if it becomes problematic to use or reduce sales instead. The website would be shut down and the sponsor would continue to use Menufy.
+* The system shall be retired if it becomes problematic to use or reduce sales instead. The website shuts down and the sponsor would continue to use Menufy's website.
 # 7. Project Constraints
 * Project should not cost money to create or maintain and requirements phase should be done by the end of May/June 2023 and the implementation, testing, integration phase by the end of 2023.
-* Potential costs in implementing should be discussed with sponsor.
+* Potential costs should be discussed with sponsor.
+* All functionalities of the previous website should be retained.
 # 8. Appendix
 ## 8.1 Acronyms and abbreviations
