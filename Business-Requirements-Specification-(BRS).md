@@ -1,9 +1,10 @@
 # 1. Introduction
 ## 1. Business purpose
-The proposed system would be a website to improve the organization's sales, popularity, and navigability. The current business model is using a website from Menufy, a third party order platform. The sponsor is comfortable with the current website, but is willing to seek alternatives if it is more profitable. Menufy model diverts the costs of to the restaurant's customers and 
+The proposed system would be a website to improve the organization's sales, popularity, and navigability. The current business model is using a website from Menufy, a third party order platform. The sponsor is comfortable with the current website, but is willing to seek alternatives if it is more profitable. Menufy model diverts the costs of to the restaurant's customers and charge the restaurant 12.5% of the order. However, the current website is a template that is not competitive with the standards. 
 ## 2. Business scope
-The organization is a family restaurant business that offers both dine-in, carry-out, and delivery by other third party apps such as UberEats. There are tables available that satisfy the ADA requirement for wheelchair access. The users are customers who plan to eat, restaurant staff such as servers and cooks, and the sponsor who is managing the restaurant as the co-owner. Menufy currently offers compatibility with smartphones in terms of an app, delivery services compatibility, order notifications, order management through a POS system, and sharing the internal customer base using Menufy. Menufy does allow to using a new website instead of the the template they offered. The organization will retain all the functionality of the current Menufy system, as they does allow you to link with a website you have instead of relying on their template. The "Order Online" button will transition to the new proposed website.
+The organization is a family restaurant business that offers both dine-in, carry-out, and delivery by other third party apps such as UberEats. There are tables available that satisfy the ADA requirement for wheelchair access. The users are customers who plan to eat, restaurant staff such as servers and cooks, and the sponsor who is managing the restaurant as the co-owner. In case of natural disaster, the restaurant will not be opened or will have reduced capabilities based on the sponsor's discretion. Menufy currently offers compatibility with smartphones in terms of an app, delivery services compatibility, order notifications, order management through a POS system, and sharing the internal customer base using Menufy. Menufy does allow to using a new website instead of the the template they offered. The organization will retain all the functionality of the current Menufy system, as they does allow you to link with a website you have instead of relying on their template. The "Order Online" button will transition to the new proposed website.
 ## 3. Overview
+The business is interested in serving the customers.
 ## 4. Definitions
 ## 5. Major stakeholders 
 The sponsor is one of the co-owners of the restaurant that I sought out and is the person who will be in charge of the restaurant operation. He is involved in changing the menu, prices, and operation times. There are other co-owners involved financially, but otherwise not involved in the process as long the restaurant profits.
@@ -33,9 +34,10 @@ Florida statue 509.142 states the operator of public food service establishment 
 The proposed website should obtain the following business results:
 * reduction in waste in terms of food;
 * increase in customers and sales;
-*
+* reduce wait times for dine-in, carry-out, and delivery;
+* improve customer satisfaction;
 ## 3. Business model
-After reviewing the current website from Menufy, it would be ideal to add more to the website. In regards to the menu items, there should be images and descriptions as this will allow prospective customers to get a idea of what is being served, especially if they are unfamiliar with the food. Reduction in waste in terms of food can be done through the online promotions that customers will need to sign up for.
+After reviewing the current website from Menufy, it would be ideal to add more to the website. In regards to the menu items, there should be images and descriptions as this will allow prospective customers to get a idea of what is being served, especially if they are unfamiliar with the food. Reduction in waste in terms of food can be done through the online promotions that customers will need to sign up for. To reduce wait times, the website would have a way to reserve or a form of waiting list to gauge how busy the restaurant is. Doing so would allow customers to be less frustrated if they wait for the food for a more than expected time period. 
 ## 4. Information environment
 # 4. Business operational requirements
 ## 1. Business processes
