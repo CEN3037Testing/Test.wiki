@@ -79,7 +79,7 @@ The business rules are the following:
 * The website shall allow user to message to the restaurant.
 * The website shall notify the sponsor if the user's transaction when through and prepare a notification of the order.
 * The website shall display an error message and the restaurant's phone number with brief message in case the system goes down.
-* The website shall be reached after clicking the "Order Online" button on the Menufy website.
+* The website can be reached after clicking the "Order Online" button on the Menufy website, which redirects the user to the new website, or chosen domain.
 # 6. Other preliminary life-cycle concepts
 ## 6.1 Preliminary acquisition concept
 * The system solution will be acquired after negotiating with the web developer involved in the project.
