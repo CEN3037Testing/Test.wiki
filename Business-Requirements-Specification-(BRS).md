@@ -33,6 +33,7 @@ Florida statue 509.142 states the operator of public food service establishment 
 The proposed website should obtain the following business results:
 * reduction in waste in terms of food;
 * increase in customers and sales;
+*
 ## 3. Business model
 After reviewing the current website from Menufy, it would be ideal to add more to the website. In regards to the menu items, there should be images and descriptions as this will allow prospective customers to get a idea of what is being served, especially if they are unfamiliar with the food. Reduction in waste in terms of food can be done through the online promotions that customers will need to sign up for.
 ## 4. Information environment
@@ -46,7 +47,7 @@ The business rules are the following:
 4. The sponsor has the executive decision on modifying the menu.
 5. Payments must only be in cash or credit. If credit, the information must be correct. 
 6. Customers must have the ability to add special consideration notes when ordering.
-7. General allergen information or disclaimer must be provided in the menu.
+7. General allergen information or disclaimer may be provided in the menu.
 8. Translation services must be provided in a way in the website for non-English speakers. 
 9. Sale of alcoholic drinks must follow state and federal laws.
 10. Restaurant has the ability to reserve the right to serve customers.
