@@ -1,6 +1,6 @@
 # 1. Introduction
 ## 1. Business purpose
-The proposed system would be a website to improve the organization's sales, popularity, and navigability. The current business model is using a website from Menufy, a third party order platform. The sponsor is comfortable with the current website, but is willing to seek alternatives if it is more profitable. 
+The proposed system would be a website to improve the organization's sales, popularity, and navigability. The current business model is using a website from Menufy, a third party order platform. The sponsor is comfortable with the current website, but is willing to seek alternatives if it is more profitable. Menufy model diverts the costs of to the restaurant's customers and 
 ## 2. Business scope
 The organization is a family restaurant business that offers both dine-in, carry-out, and delivery by other third party apps such as UberEats. There are tables available that satisfy the ADA requirement for wheelchair access. The users are customers who plan to eat, restaurant staff such as servers and cooks, and the sponsor who is managing the restaurant as the co-owner. Menufy currently offers compatibility with smartphones in terms of an app, delivery services compatibility, order notifications, order management through a POS system, and sharing the internal customer base using Menufy. Menufy does allow to using a new website instead of the the template they offered. The organization will retain all the functionality of the current Menufy system, as they does allow you to link with a website you have instead of relying on their template. The "Order Online" button will transition to the new proposed website.
 ## 3. Overview
@@ -11,7 +11,7 @@ The sponsor is one of the co-owners of the restaurant that I sought out and is t
 * Menufy website : https://support.menufy.com/hc/en-us
 # 3. Business management requirements
 ## 1. Business environment
-The CS/SB 148: Beverage Law and the Florida Statue 562.11 state that selling alcohol drinks shows that the alcoholic drinks must be secured, unopened, contained in a sealed bag, and available to customer who are 21 and older. The restaurant serves the right to not serve anyone as long as it doesn't violate anti-discrimination laws. The Federal Civil Right Act of 1964 shows the restaurant must serve the protected class base on the following:
+For the case for selling alcohol, there are certain laws and statues to follow in Florida. The CS/SB 148: Beverage Law and the Florida Statue 562.11 state that selling alcohol drinks shows that the alcoholic drinks must be secured, unopened, contained in a sealed bag, and available to customer who are 21 and older. The restaurant serves the right to not serve anyone as long as it doesn't violate anti-discrimination laws. The Federal Civil Right Act of 1964 shows the restaurant must serve the protected class base on the following:
 * race or color
 * national origin or citizenship status
 * religion or creed
@@ -30,7 +30,11 @@ Florida statue 509.142 states the operator of public food service establishment 
 * conduct that constitutes as a nuisance
 
 ## 2. Mission, goals, and objectives
+The proposed website should obtain the following business results:
+* reduction in waste in terms of food;
+* increase in customers and sales;
 ## 3. Business model
+After reviewing the current website from Menufy, it would be ideal to add more to the website. In regards to the menu items, there should be images and descriptions as this will allow prospective customers to get a idea of what is being served, especially if they are unfamiliar with the food. Reduction in waste in terms of food can be done through the online promotions that customers will need to sign up for.
 ## 4. Information environment
 # 4. Business operational requirements
 ## 1. Business processes
@@ -44,8 +48,8 @@ The business rules are the following:
 6. Customers must have the ability to add special consideration notes when ordering.
 7. General allergen information or disclaimer must be provided in the menu.
 8. Translation services must be provided in a way in the website for non-English speakers. 
-9. Disclaimer must be provided for alcoholic drinks 
-10. While following anti-discrimination laws, restaurant reserves the right to serve customers.
+9. Sale of alcoholic drinks must follow state and federal laws.
+10. Restaurant has the ability to reserve the right to serve customers.
 ## 3. Business operational constraints
 ## 4. Business operational modes
 ## 5. Business operational quality
@@ -64,14 +68,15 @@ The business rules are the following:
 ### c) support environment
 * General and technical support for the system is done through email, phone, and direct message listed by the website.
 ## 5.2 Preliminary operational scenarios
-* The system shall allow the user to add and remove items to shopping cart.
-* The system shall allow user to checkout, adjust for tips, and securely pay with a credit card.
-* The system shall provide the user information about the items with brief description.
-* The system shall allow the user to reserve order or reserve tables through the calendar function.
-* The system shall allow user to subscribe to email list to receive promotional ads at the sponsor's discretion.
-* The system shall allow user to message to the restaurant.
-* The system shall notify the sponsor if the user's transaction when through and prepare a notification of the order.
-* The system shall display an error message and the restaurant's phone number with brief message in case the system goes down.
+* The website shall allow the user to add and remove items to shopping cart.
+* The website shall allow user to checkout, adjust for tips, and securely pay with a credit card.
+* The website shall provide the user information about the items with brief description.
+* The website shall allow the user to reserve order or reserve tables through the calendar function.
+* The website shall allow user to subscribe to email list to receive promotional ads at the sponsor's discretion.
+* The website shall allow user to message to the restaurant.
+* The website shall notify the sponsor if the user's transaction when through and prepare a notification of the order.
+* The website shall display an error message and the restaurant's phone number with brief message in case the system goes down.
+* The website shall be reached after clicking the "Order Online" button on the Menufy website.
 # 6. Other preliminary life-cycle concepts
 ## 6.1 Preliminary acquisition concept
 * The system solution will be acquired after negotiating with the web developer involved in the project.
