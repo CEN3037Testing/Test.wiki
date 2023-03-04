@@ -6,6 +6,7 @@ The organization is a family restaurant business that offers both dine-in, carry
 ## 3. Overview
 ## 4. Definitions
 * Point of sale (POS): where the retail transactions takes place along with other functions belonging to the business.
+* Sponsor: one of the co-owners of the restaurant and the main person to report for this project.
 ## 5. Major stakeholders 
 The sponsor is one of the co-owners of the restaurant that I sought out and is the person who will be in charge of the restaurant operation. He is involved in changing the menu, prices, and operation times. There are other co-owners involved financially, but otherwise not involved in the process as long the restaurant profits. 
 # 2. References
