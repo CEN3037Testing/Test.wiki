@@ -52,7 +52,6 @@ c) Database configuration: For the sign up for promotional deals, the customer's
 # 4. Business operational requirements
 ## 1. Business processes
 
-
 ![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity/MediumFidelity1024_1.jpg)
 Fig. 1: The home page for the website.
 ![MediumFidelity1024_2](https://user-images.githubusercontent.com/119522861/222935789-63c69d15-efcf-4326-a044-dc2a310d9014.jpg)
@@ -65,6 +64,8 @@ Fig. 4: The web page for menu as well as the cart's estimate before ordering.
 Fig. 5: The web page for checkout after confirming the order.
 ![MediumFidelity1024_6](https://user-images.githubusercontent.com/119522861/222935805-f45aa84c-fd24-4ca1-a363-ecb4f3c6392b.jpg)
 Fig. 6: The web page for receipt, location, and time frame after checking out.
+![](![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity/MediumFidelity1024_7.jpg))
+Fig. 7: The web page for reservations, check deals, and dates of operation.
 ![MediumFidelity1024_7](https://user-images.githubusercontent.com/119522861/222935807-c087ddac-3383-4ed8-a855-db51b91bbcb8.jpg)
 Fig. 7: The web page for error in case the website cannot be reached in any way.
 
