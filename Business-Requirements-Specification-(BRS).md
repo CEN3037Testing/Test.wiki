@@ -1,7 +1,7 @@
 # 1. Introduction
 Changes in Restaurant Website Proposal
 ## 1. Business purpose
-The business domain name is Krab Hut. The proposed system would be a website to improve the organization's sales, popularity, and navigability. The current business model is using a website from Menufy, a third party order platform. The sponsor is comfortable with the current website, but is willing to seek alternatives if it is more profitable. Menufy model d![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity.pdf)iverts the costs of to the restaurant's customers and charge the restaurant 12.5% of the order for deliveries. However, the current website is a template that is not competitive with the standards to other popular dine-in restaurants and fast food chains.
+The proposed system would be a website to improve the organization's sales, popularity, and navigability. The current business model is using a website from Menufy, a third party order platform. The sponsor is comfortable with the current website, but is willing to seek alternatives if it is more profitable. Menufy model d![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity.pdf)iverts the costs of to the restaurant's customers and charge the restaurant 12.5% of the order for deliveries. However, the current website is a template that is not competitive with the standards to other popular dine-in restaurants and fast food chains.
 ## 2. Business scope
 The organization is a family restaurant business that offers both dine-in, carry-out, and delivery by other third party apps such as UberEats. There are tables and parking available that satisfy the ADA requirement for wheelchair access. The users are customers who plan to eat, restaurant staff such as servers and cooks, and the sponsor who is managing the restaurant as the co-owner. In case of natural disaster, the restaurant will not be opened or will have reduced capabilities based on the sponsor's discretion. Menufy currently offers compatibility with smartphones in terms of an app, delivery services compatibility, order notifications, order management through a POS system, and sharing the internal customer base using Menufy. Menufy does allow to using a new website instead of the the template they offered. The organization will retain all the functionality of the current Menufy system, as they does allow you to link with a website you have instead of relying on their template. The "Order Online" button will transition to the new proposed website.
 ## 3. Overview
@@ -49,7 +49,7 @@ After reviewing the current website from Menufy, it would be ideal to add more t
 ## 4. Information environment
 a) Project Portfolio: The proposed website should function under Menufy's platform and is the only project at the moment. The proposed website should have the same or more functionalities when compared to the current website. There should be design changes to keep the website more competitive with other restaurants.
 b) Long term system plan: The 
-c) Database configuration: For the sign up for promotional deals, the customer's full name and email are saved in order to send out email regarding promotional deals. This data should only be known and accessed by the Menufy and the sponsor. 
+c) Database configuration: For the sign up for promotional deals, the customer's full name and email are saved in order to send out email regarding promotional deals. This data should only be known and accessed by the Menufy and the sponsor. Details regarding the customer's transactions are known to the servers and the sponsor in the POS systems given by Menufy. 
 # 4. Business operational requirements
 ## 1. Business processes
 
@@ -68,6 +68,7 @@ Fig. 5: The web page for checkout after confirming the order.
 Fig. 6: The web page for receipt, location, and time frame after checking out.
 ![MediumFidelity1024_7](https://user-images.githubusercontent.com/119522861/222935807-c087ddac-3383-4ed8-a855-db51b91bbcb8.jpg)
 Fig. 7: The web page for error in case the website cannot be reached in any way.
+
 ## 2. Business operational policies and rules
 The business operational policies and rules are the following:
 1. All completed orders should have a receipt that provides the quantity, base item price, subtotal, taxes, tips, and total in dollars.
