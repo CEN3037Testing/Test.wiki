@@ -52,7 +52,12 @@ b) Long term system plan: The
 c) Database configuration: For the sign up for promotional deals, the customer's full name and email are saved in order to send out email regarding promotional deals. This data should only be known and accessed by the Menufy and the sponsor. 
 # 4. Business operational requirements
 ## 1. Business processes
-![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity.pdf)
+
+
+[![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity.pdf)](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity/MediumFidelity1024_1.jpg)
+
+
+
 ## 2. Business operational policies and rules
 The business operational policies and rules are the following:
 1. All completed orders should have a receipt that provides the quantity, base item price, subtotal, taxes, tips, and total in dollars.
