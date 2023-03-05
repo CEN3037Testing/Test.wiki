@@ -108,7 +108,7 @@ Sponsor can do all activities for each role.
 # 5. Preliminary operation concept of proposed system
 ## 5.1 Preliminary operational concept
 ### a) operational policies and constraints
-* The system shall only be used by the sponsor, customers, and developer who are maintaining. 
+* The system shall only be used by the co-owner, restaurant staff, customers, and developer who are maintaining. 
 ### b) description of the proposed system
 * The system shall be a restaurant website aimed at food pickups and shall be compatible with third party apps for food deliveries.
 ### c) modes of system operation
