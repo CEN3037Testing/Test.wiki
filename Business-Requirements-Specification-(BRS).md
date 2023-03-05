@@ -54,7 +54,7 @@ c) Database configuration: For the sign up for promotional deals, the customer's
 ## 1. Business processes
 
 
-[![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity.pdf)](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity/MediumFidelity1024_1.jpg)
+![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity/MediumFidelity1024_1.jpg)
 
 
 
