@@ -50,7 +50,7 @@ a) Project Porffolio
 *
 # 4. Business operational requirements
 ## 1. Business processes
-
+![](file:///C:/Users/Tony/Downloads/MediumFidelity.pdf)
 ## 2. Business operational policies and rules
 The business operational policies and rules are the following:
 1. All completed orders should have a receipt that provides the quantity, base item price, subtotal, taxes, tips, and total in dollars.
