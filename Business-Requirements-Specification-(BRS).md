@@ -63,10 +63,10 @@ Fig. 4: The web page for menu as well as the cart's estimate before ordering.
 ![MediumFidelity1024_5](https://user-images.githubusercontent.com/119522861/222935795-23e6892d-da76-4966-b90f-3114f4d83ca3.jpg)
 Fig. 5: The web page for checkout after confirming the order.
 ![MediumFidelity1024_6](https://user-images.githubusercontent.com/119522861/222935805-f45aa84c-fd24-4ca1-a363-ecb4f3c6392b.jpg)
-Fig. 6: The web page for receipt, location, and time frame after checking out.
-![](![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity/MediumFidelity1024_7.jpg))
+Fig. 6: The web page for receipt, location, and time frame after checking out.(![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity/MediumFidelity1024_7.jpg))
 Fig. 7: The web page for reservations, check deals, and dates of operation.
-![MediumFidelity1024_7](https://user-images.githubusercontent.com/119522861/222935807-c087ddac-3383-4ed8-a855-db51b91bbcb8.jpg)
+
+![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity/MediumFidelity1024_8.jpg)
 Fig. 7: The web page for error in case the website cannot be reached in any way.
 
 ## 2. Business operational policies and rules
