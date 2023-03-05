@@ -1,5 +1,4 @@
 # 1. Introduction
-Changes in Restaurant Website Proposal
 ## 1. Business purpose
 The proposed system would be a website to improve the organization's sales, popularity, and navigability. The current business model is using a website from Menufy, a third party order platform. The sponsor is comfortable with the current website, but is willing to seek alternatives if it is more profitable. Menufy model d![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity.pdf)iverts the costs of to the restaurant's customers and charge the restaurant 12.5% of the order for deliveries. However, the current website is a template that is not competitive with the standards to other popular dine-in restaurants and fast food chains.
 ## 2. Business scope
