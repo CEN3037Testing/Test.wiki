@@ -46,11 +46,11 @@ The proposed website should obtain the following business results:
 ## 3. Business model
 After reviewing the current website from Menufy, it would be ideal to add more to the website. In regards to the menu items, there should be images and descriptions as this will allow prospective customers to get a idea of what is being served, especially if they are unfamiliar with the food. Reduction in waste in terms of food can be done through the online promotions that customers will need to sign up for. Also, receipts from online orders can be saved so the owner can make market adjustments in serving certain foods and when ordering food from suppliers. To reduce wait times, the website would have a way to reserve or a form of waiting list to gauge how busy the restaurant is. Doing so would allow customers to be less frustrated if they wait for the food for a more than expected time period. Increasing customers through repeat or new customers can be done through improving SEO keywords to reach the website along with promotional deals to entice customers to come back.
 ## 4. Information environment
-a) Project Porffolio
-*
+a) Project Portfolio: The proposed website should function under Menufy's platform and is the only project at the moment. The proposed website should have the same or more functionalities when compared to the current website. There should be design changes to keep the website more competitive with other restaurants.
+b) Long term system plan: The 
+c) Database configuration: For the sign up for promotional deals, the customer's full name and email are saved in order to send out email regarding promotional deals. This data should only be known and accessed by the Menufy and the sponsor. 
 # 4. Business operational requirements
 ## 1. Business processes
-![](file:///C:/Users/Tony/Downloads/MediumFidelity.pdf)
 ## 2. Business operational policies and rules
 The business operational policies and rules are the following:
 1. All completed orders should have a receipt that provides the quantity, base item price, subtotal, taxes, tips, and total in dollars.
