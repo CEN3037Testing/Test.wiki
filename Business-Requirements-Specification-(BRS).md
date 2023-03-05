@@ -81,6 +81,7 @@ The business operational policies and rules are the following:
 8. Translation services may be provided in a way in the website for non-English speakers. 
 9. Sale of alcoholic drinks must follow state and federal laws.
 10. Restaurant has the ability to reserve the right to serve customers.
+11. Restaurant's website must display name, address, hours of operations, and phone number.
 ## 3. Business operational constraints
 * Every completed order must show the receipt after checking out.
 ## 4. Business operational modes
