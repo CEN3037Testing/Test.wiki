@@ -99,7 +99,7 @@ Customers can order food, sign up for deals, buy gift certificates, setup reserv
 Hosts can help setup reservations.
 Servers can access the POS system, separate orders for individual purchases, order food, and buy gift certificates.
 Cooks can only respond to tickets from POS system.
-Sponsor can do all activities for each roles.
+Sponsor can do all activities for each role.
 
 # 5. Preliminary operation concept of proposed system
 ## 5.1 Preliminary operational concept
