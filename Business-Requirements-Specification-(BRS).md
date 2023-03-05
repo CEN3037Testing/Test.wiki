@@ -94,6 +94,7 @@ The business operational policies and rules are the following:
 * Servers: people serve the customers.
 * Sponsor: equivalent to manager.
 * Customers: people who buy food from restaurant.
+
 Customers can order food, sign up for deals, buy gift certificates, setup reservations, and separate orders for individual purchases.
 Hosts can help setup reservations.
 Servers can access the POS system, separate orders for individual purchases, order food, and buy gift certificates.
