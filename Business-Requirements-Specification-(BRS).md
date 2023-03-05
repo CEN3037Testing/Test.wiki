@@ -55,13 +55,19 @@ c) Database configuration: For the sign up for promotional deals, the customer's
 
 
 ![](https://github.com/CEN3037Testing/Test/blob/main/MediumFidelity/MediumFidelity1024_1.jpg)
+Fig. 1: The home page for the website.
 ![MediumFidelity1024_2](https://user-images.githubusercontent.com/119522861/222935789-63c69d15-efcf-4326-a044-dc2a310d9014.jpg)
+Fig. 2: The popup window for splitting orders.
 ![MediumFidelity1024_3](https://user-images.githubusercontent.com/119522861/222935792-b99a81cf-d7ed-4a8a-8d6c-efed29f7b835.jpg)
+Fig. 3: The popup window for email list.
 ![MediumFidelity1024_4](https://user-images.githubusercontent.com/119522861/222935801-efb3325e-6bc1-42d2-9100-46c5fd46ca2a.jpg)
+Fig. 4: The web page for menu as well as the cart's estimate before ordering.
 ![MediumFidelity1024_5](https://user-images.githubusercontent.com/119522861/222935795-23e6892d-da76-4966-b90f-3114f4d83ca3.jpg)
+Fig. 5: The web page for checkout after confirming the order.
 ![MediumFidelity1024_6](https://user-images.githubusercontent.com/119522861/222935805-f45aa84c-fd24-4ca1-a363-ecb4f3c6392b.jpg)
+Fig. 6: The web page for receipt, location, and time frame after checking out.
 ![MediumFidelity1024_7](https://user-images.githubusercontent.com/119522861/222935807-c087ddac-3383-4ed8-a855-db51b91bbcb8.jpg)
-
+Fig. 7: The web page for error in case the website cannot be reached in any way.
 ## 2. Business operational policies and rules
 The business operational policies and rules are the following:
 1. All completed orders should have a receipt that provides the quantity, base item price, subtotal, taxes, tips, and total in dollars.
