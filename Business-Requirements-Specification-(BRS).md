@@ -89,6 +89,13 @@ The business operational policies and rules are the following:
 * In scenarios if the restaurant is too busy or near closing, the waiting list or reservations will only work for the following day.
 ## 5. Business operational quality
 ## 6. Business structure
+* Hosts: people who seats the customers.
+* Cooks: people who respond to orders.
+* Servers: people serve the customers.
+* Sponsor: equivalent to manager.
+* Customers: people who buy food from restaurant.
+
+
 # 5. Preliminary operation concept of proposed system
 ## 5.1 Preliminary operational concept
 ### a) operational policies and constraints
