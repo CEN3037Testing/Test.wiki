@@ -46,11 +46,13 @@ The proposed website should obtain the following business results:
 ## 3. Business model
 After reviewing the current website from Menufy, it would be ideal to add more to the website. In regards to the menu items, there should be images and descriptions as this will allow prospective customers to get a idea of what is being served, especially if they are unfamiliar with the food. Reduction in waste in terms of food can be done through the online promotions that customers will need to sign up for. Also, receipts from online orders can be saved so the owner can make market adjustments in serving certain foods and when ordering food from suppliers. To reduce wait times, the website would have a way to reserve or a form of waiting list to gauge how busy the restaurant is. Doing so would allow customers to be less frustrated if they wait for the food for a more than expected time period. Increasing customers through repeat or new customers can be done through improving SEO keywords to reach the website along with promotional deals to entice customers to come back.
 ## 4. Information environment
-a) 
+a) Project Porffolio
+*
 # 4. Business operational requirements
 ## 1. Business processes
+
 ## 2. Business operational policies and rules
-The business rules are the following:
+The business operational policies and rules are the following:
 1. All completed orders should have a receipt that provides the quantity, base item price, subtotal, taxes, tips, and total in dollars.
 2. All order that are canceled, in-progress, or completed must be notified to the customer and appropriate restaurant staff.
 3. Accessibility options must be provided to customers.
@@ -58,7 +60,7 @@ The business rules are the following:
 5. Payments must only be in cash or credit. If credit, the information must be correct. 
 6. Customers must have the ability to add special consideration notes when ordering.
 7. General allergen information or disclaimer may be provided in the menu.
-8. Translation services must be provided in a way in the website for non-English speakers. 
+8. Translation services may be provided in a way in the website for non-English speakers. 
 9. Sale of alcoholic drinks must follow state and federal laws.
 10. Restaurant has the ability to reserve the right to serve customers.
 ## 3. Business operational constraints
