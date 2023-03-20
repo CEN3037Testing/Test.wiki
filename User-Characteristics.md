@@ -23,6 +23,10 @@ Owner
 * How would you want to modify the menu?
 * How frequently would you use the software?
 
+Restaurant staff
+* How likely are you willing to learn about the new software?
+* What are ways to streamline the experience? 
+
 ### Prototypes
 * Usage of wireframe as inspiration
 * Elicit requirements by having a physical or virtual meetup with the client and go through the functionalities step by step.
