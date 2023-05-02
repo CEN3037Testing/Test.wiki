@@ -3,9 +3,9 @@
 The purpose of this document is to build software to manage restaurant activities and to improve functionalities from the previous software.
 ## 1.2 Scope
 Describe the scope of the software under consideration by
-a) The software product to be produced will be a website that is compatible with the Menufy system. 
-b) The website will allow customers to order food, to place reservations, to order gift certificates, and to sign up for an email-list.,
-c) The proposed website will improve the restaurant’s overall sales and help streamline the dine-in experience to meet the demands of an online world as well as performing within occupant capacity of the restaurant.
+* The software product to be produced will be a website that is compatible with the Menufy system. 
+* The website will allow customers to order food, to place reservations, to order gift certificates, and to sign up for an email-list.,
+* The proposed website will improve the restaurant’s overall sales and help streamline the dine-in experience to meet the demands of an online world as well as performing within occupant capacity of the restaurant.
 ## 1.3 Product Overview
 ### 1.3.1 Product perspective
 The website should be able to function with the Menufy ordering system to handle online orders. Without compatibility, there will not be functionality with the POS systems and will subject the website’s usage to dine-in or take-out only.
